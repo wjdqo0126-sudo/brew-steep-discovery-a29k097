@@ -433,6 +433,16 @@
             #quiz .glass-card { padding: .8rem; }
             #quiz-options button { min-height: 3rem; padding: .7rem .85rem; }
         }
+        @media (max-height: 500px) and (max-width: 950px) {
+            body.intro-gated #hero,
+            body.intro-gated .journey-hero-track,
+            body.intro-gated .hero-panel { height: 100svh !important; min-height: 100svh !important; }
+            body.intro-gated .hero-panel { justify-content: flex-start; overflow-y: auto; padding: 4.75rem 1rem 1rem; }
+            body.intro-gated .hero-panel h1 { min-height: 0; font-size: clamp(1.8rem, 7vh, 2.7rem) !important; line-height: 1 !important; }
+            body.intro-gated .hero-panel .space-y-8 > :not(:first-child) { margin-top: .65rem; }
+            body.intro-gated .hero-panel [data-i18n="hero.subtitle"] { font-size: .86rem !important; line-height: 1.4; }
+            body.intro-gated .hero-start-btn { min-height: 3rem; }
+        }
         /* Show only the intro until its explicit start button is used. */
         html.intro-gated, body.intro-gated { height: 100svh; overflow: hidden; overscroll-behavior: none; }
         body.intro-gated { position: fixed; inset: 0; width: 100%; }
