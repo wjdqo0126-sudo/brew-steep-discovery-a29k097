@@ -400,6 +400,39 @@
             .hero-panel { min-height: 0; padding-top: 5rem; padding-bottom: 1rem; overflow-y: auto; }
             .hero-panel h1 { min-height: 2em; font-size: clamp(2.6rem, 6vh, 4rem) !important; }
         }
+        /* Mobile pages use document flow so sticky panels and fixed navigation do not cover content. */
+        @media (max-width: 767px) {
+            html { scroll-padding-top: 5rem; }
+            section[id], #quiz { scroll-margin-top: 0 !important; }
+            .journey-scene { position: relative; top: auto; min-height: 100svh; }
+            #quiz {
+                position: relative; top: auto; min-height: 100svh; justify-content: flex-start;
+                padding: 1.25rem 1rem calc(6rem + env(safe-area-inset-bottom));
+            }
+            #quiz .text-center.mb-10 { margin-bottom: 1rem; }
+            #quiz .glass-card { padding: 1rem; }
+            #quiz-progress-bar-bg { margin-bottom: 1rem; }
+            #quiz-question { margin-bottom: 1rem; font-size: clamp(1.05rem, 4.4vw, 1.25rem); line-height: 1.4; }
+            #quiz-options { gap: .65rem; }
+            #quiz-options button { min-height: 3.5rem; padding: .9rem 1rem; font-size: .92rem; line-height: 1.35; }
+            #quiz-result { padding: .5rem 0; gap: 1rem; }
+            #quiz-result > div:first-child { width: 3.25rem; height: 3.25rem; }
+            #quiz-result h3 { font-size: clamp(1.65rem, 7vw, 2.1rem); line-height: 1.2; }
+        }
+        @media (max-width: 380px) {
+            #catalog-grid > .catalog-card > div:last-child > .grid.grid-cols-2 { grid-template-columns: 1fr; }
+            #main-header .max-w-7xl { gap: .5rem; }
+            #main-header .max-w-7xl > a { min-width: 0; gap: .5rem; }
+            #main-header .max-w-7xl > a .font-serif { font-size: 1rem; }
+            #main-header .max-w-7xl > a .text-\[9px\] { font-size: 8px; }
+            #lang-select { padding-left: .45rem; padding-right: .45rem; }
+        }
+        @media (max-height: 680px) and (max-width: 767px) {
+            #quiz { padding-top: .75rem; }
+            #quiz .text-center.mb-10 { margin-bottom: .65rem; }
+            #quiz .glass-card { padding: .8rem; }
+            #quiz-options button { min-height: 3rem; padding: .7rem .85rem; }
+        }
         /* Show only the intro until its explicit start button is used. */
         html.intro-gated, body.intro-gated { height: 100svh; overflow: hidden; overscroll-behavior: none; }
         body.intro-gated { position: fixed; inset: 0; width: 100%; }
