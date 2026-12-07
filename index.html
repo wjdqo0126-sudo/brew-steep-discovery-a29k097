@@ -443,6 +443,59 @@
             body.intro-gated .hero-panel [data-i18n="hero.subtitle"] { font-size: .86rem !important; line-height: 1.4; }
             body.intro-gated .hero-start-btn { min-height: 3rem; }
         }
+        /* A quiet tea-room palette across the whole tasting journey. */
+        body { background: #211811 !important; color: #f3e8d8; }
+        body::before {
+            display: block;
+            background:
+                radial-gradient(ellipse 70% 42% at 12% 4%, rgba(142, 94, 51, .24), transparent 74%),
+                radial-gradient(ellipse 60% 46% at 88% 48%, rgba(76, 99, 68, .18), transparent 74%),
+                radial-gradient(ellipse 75% 52% at 35% 100%, rgba(114, 69, 38, .2), transparent 78%);
+        }
+        .glass-header { background: rgba(34, 25, 18, .88); border-bottom-color: rgba(207, 167, 112, .22); color: #f3e8d8; }
+        #main-header .gold-gradient-text { background: linear-gradient(100deg, #fff1dc, #d8b77d); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        #main-header .text-gray-400 { color: #c0ad97; }
+        #main-header [class*="bg-brand-500/20"] { background: rgba(179, 134, 83, .16); }
+        #main-header [class*="border-brand-500/40"] { border-color: rgba(207, 167, 112, .34); }
+        #main-header .text-brand-gold { color: #d9b36f; }
+        #main-header nav a { color: #f2e7d6; }
+        #lang-select { color: #f2e7d6 !important; background: #34271d !important; border-color: #705438 !important; }
+        #mobile-journey { background: rgba(34, 25, 18, .95) !important; border-color: rgba(207, 167, 112, .25); }
+        #mobile-journey a { color: #eadcc7; }
+        #scroll-flow { background: linear-gradient(90deg, #8d6240, #d7b778 54%, #738269); box-shadow: 0 0 12px rgba(200, 158, 101, .3); }
+        .journey-hero-track { background: #211811; }
+        .hero-panel { background: #211811; color: #fff7eb; }
+        .hero-panel::before {
+            background: linear-gradient(90deg, rgba(23, 15, 10, .73), rgba(23, 15, 10, .3) 62%, rgba(23, 15, 10, .12)),
+                        linear-gradient(180deg, rgba(23, 15, 10, .1) 0%, transparent 48%, rgba(23, 15, 10, .48) 100%);
+        }
+        .hero-panel::after { background: radial-gradient(ellipse at center, transparent 26%, rgba(23, 15, 10, .12) 68%, rgba(23, 15, 10, .4) 100%); }
+        #hero-video { object-position: center 55%; filter: brightness(.72) saturate(.84) sepia(.07); }
+        .hero-kicker { background: rgba(52, 38, 27, .78) !important; border-color: rgba(216, 183, 125, .48) !important; color: #f3dfb7 !important; box-shadow: 0 6px 24px rgba(20, 12, 7, .24); }
+        .hero-kicker i { color: #d7a86b !important; }
+        .hero-panel h1 .gold-gradient-text { background: linear-gradient(100deg, #fff6e8, #f2d8aa 56%, #d5ad73); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-panel [data-i18n="hero.subtitle"] { color: #f4eadc !important; }
+        .hero-start-btn { background: #e7d4b5 !important; color: #261b13 !important; box-shadow: 0 12px 36px rgba(16, 10, 6, .36); }
+        .hero-start-btn:hover { background: #f2e5d0 !important; }
+        #quiz, #philosophy, #archive, #timer, #guide { background-color: #241a13; color: #f1e5d3; }
+        .journey-scene::before { background: linear-gradient(160deg, rgba(35, 25, 18, .98), rgba(63, 43, 28, .88) 54%, rgba(27, 35, 26, .96)); }
+        .journey-quiz::before { background: radial-gradient(ellipse at 16% 0%, rgba(145, 100, 59, .24), transparent 56%), linear-gradient(150deg, #2a1e15, #493321 56%, #20281e); }
+        .journey-philosophy::before { background: linear-gradient(145deg, #281d15, #59402c 56%, #222a20); }
+        #archive { background-image: radial-gradient(ellipse at 84% 8%, rgba(117, 133, 91, .14), transparent 48%), linear-gradient(125deg, #2a1f17, #3a2b20 54%, #20271e); }
+        #guide .glass-card, #philosophy .glass-card, #quiz .glass-card, #catalog-grid > .catalog-card, #timer .glass-card { background: linear-gradient(145deg, rgba(95, 67, 44, .48), rgba(40, 31, 23, .9) 62%, rgba(41, 48, 35, .72)); border-color: rgba(214, 177, 123, .2); box-shadow: 0 18px 52px rgba(12, 8, 5, .22); }
+        #quiz-options button { background-color: rgba(77, 55, 37, .52); border-color: rgba(223, 190, 140, .18); color: #f5ead8; }
+        #quiz-options button:hover { background-color: rgba(104, 75, 49, .72); border-color: rgba(222, 184, 124, .62); }
+        #catalog-grid h3, #guide h3, #philosophy h3, #quiz h3 { color: #fff0dc; }
+        #catalog-grid .text-gray-400, #archive .text-gray-400, #guide .text-gray-400, #philosophy .text-gray-400, #quiz .text-gray-400 { color: #c9b8a3; }
+        #catalog-grid .catalog-notes span { background: rgba(214, 177, 123, .1); color: #dfc59c; }
+        .filter-btn:not(.active) { background: rgba(67, 50, 36, .7); color: #e8dac6; border-color: rgba(211, 176, 124, .18); }
+        .filter-btn.active { background: #a4774d; border-color: #d3ad76; color: #fff7eb; }
+        .catalog-buy-link { background: rgba(232, 213, 183, .06) !important; border-color: rgba(218, 185, 138, .18) !important; color: #f2e4cf !important; }
+        .catalog-buy-link:hover { border-color: #d1a96e !important; color: #e6c587 !important; }
+        @media (max-width: 767px) {
+            .hero-panel::before { background: linear-gradient(180deg, rgba(23, 15, 10, .42), rgba(23, 15, 10, .22) 38%, rgba(23, 15, 10, .62)); }
+            #hero-video { object-position: 58% center; }
+        }
         /* Show only the intro until its explicit start button is used. */
         html.intro-gated, body.intro-gated { height: 100svh; overflow: hidden; overscroll-behavior: none; }
         body.intro-gated { position: fixed; inset: 0; width: 100%; }
@@ -504,8 +557,8 @@
 
     <section id="hero" class="journey-hero-track hero-bg">
       <div class="hero-panel">
-        <video id="hero-video" class="absolute inset-0 w-full h-full object-cover z-0" autoplay muted loop playsinline preload="metadata" poster="https://images.pexels.com/videos/6570477/black-girl-bonfire-bouquet-boyfriend-6570477.jpeg?auto=compress&cs=tinysrgb&h=1200&w=2000" aria-hidden="true">
-            <source src="https://videos.pexels.com/video-files/6570477/6570477-hd_1920_1080_25fps.mp4" type="video/mp4">
+        <video id="hero-video" class="absolute inset-0 w-full h-full object-cover z-0" autoplay muted loop playsinline preload="metadata" poster="https://images.pexels.com/videos/8507794/adult-art-artisan-asian-8507794.jpeg?auto=compress&cs=tinysrgb&h=1200&w=2000" aria-hidden="true">
+            <source src="https://videos.pexels.com/video-files/8507794/8507794-hd_1920_1080_25fps.mp4" type="video/mp4">
         </video>
         <div class="absolute inset-0 z-[1] pointer-events-none hero-video-wash"></div>
         <div class="max-w-5xl mx-auto text-center z-10 space-y-8">
@@ -554,7 +607,7 @@
             </div>
         </div>
 
-        <a href="https://www.pexels.com/video/couple-drinking-tea-together-6570477/" target="_blank" rel="noopener noreferrer" class="absolute bottom-8 right-5 z-10 text-[10px] text-white/50 hover:text-white/80 transition-colors" data-i18n="hero.videoCredit">Video: Pavel Danilyuk / Pexels</a>
+        <a href="https://www.pexels.com/video/women-wearing-kimonos-drinking-tea-together-8507794/" target="_blank" rel="noopener noreferrer" class="absolute bottom-8 right-5 z-10 text-[10px] text-white/50 hover:text-white/80 transition-colors" data-i18n="hero.videoCredit">Video: Ivan S / Pexels</a>
 
         <!-- Scroll Indicator -->
         <div class="absolute bottom-7 left-1/2 transform -translate-x-1/2 text-center">
@@ -803,7 +856,7 @@
                     ctaQuiz: "취향 검사 시작하기",
                     ctaTimer: "추출 타이머 사용하기",
                     scroll: "아래로 내려 취향 탐험하기",
-                    videoCredit: "영상: Pavel Danilyuk / Pexels"
+                    videoCredit: "영상: Ivan S / Pexels"
                 },
                 feat: {
                     quiz: "취향 유형 검사", quizDesc: "8문항 취향 유형 테스트",
@@ -865,7 +918,7 @@
                     ctaQuiz: "Start the taste quiz",
                     ctaTimer: "Use Brew Timer",
                     scroll: "SCROLL TO EXPLORE YOUR TASTE",
-                    videoCredit: "Video: Pavel Danilyuk / Pexels"
+                    videoCredit: "Video: Ivan S / Pexels"
                 },
                 feat: {
                     quiz: "Taste Type Quiz", quizDesc: "8-question taste profile",
@@ -930,7 +983,7 @@
                     ctaQuiz: "好みタイプ診断を始める",
                     ctaTimer: "タイマーを使う",
                     scroll: "スクロールして好みを探す",
-                    videoCredit: "動画: Pavel Danilyuk / Pexels"
+                    videoCredit: "動画: Ivan S / Pexels"
                 },
                 feat: {
                     quiz: "好みタイプ診断", quizDesc: "8問の好みタイプテスト",
@@ -995,7 +1048,7 @@
                     ctaQuiz: "开始口味类型测试",
                     ctaTimer: "使用萃取计时器",
                     scroll: "向下探索您的口味",
-                    videoCredit: "视频：Pavel Danilyuk / Pexels"
+                    videoCredit: "视频：Ivan S / Pexels"
                 },
                 feat: {
                     quiz: "口味类型测试", quizDesc: "8题口味类型测试",
