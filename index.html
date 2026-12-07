@@ -496,6 +496,34 @@
             .hero-panel::before { background: linear-gradient(180deg, rgba(23, 15, 10, .42), rgba(23, 15, 10, .22) 38%, rgba(23, 15, 10, .62)); }
             #hero-video { object-position: 58% center; }
         }
+        .hero-panel > .max-w-5xl > .pt-4 {
+            display: flex !important; align-self: flex-start; justify-content: flex-start;
+            flex-wrap: wrap; gap: .65rem; margin-top: .1rem; padding-top: 0;
+            color: #ead8b8; font-size: .76rem; letter-spacing: .08em;
+        }
+        .hero-panel > .max-w-5xl > .pt-4 span {
+            padding: .42rem .75rem; border: 1px solid rgba(218, 186, 137, .24);
+            border-radius: 999px; background: rgba(42, 30, 21, .48);
+        }
+        .hero-panel > .max-w-5xl > .pt-4 i { color: #c79b63 !important; font-size: .65rem; }
+        #catalog-grid > .catalog-card { position: relative; overflow: hidden; transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease; }
+        #catalog-grid > .catalog-card::before {
+            content: ""; position: absolute; z-index: 0; pointer-events: none;
+            width: 17rem; aspect-ratio: 1; top: -9rem; right: -8rem; border-radius: 50%; opacity: .32;
+            transition: opacity .35s ease, transform .5s ease;
+        }
+        #catalog-grid > .catalog-card.catalog-card--coffee::before { background: radial-gradient(circle, rgba(192, 126, 69, .42), transparent 68%); }
+        #catalog-grid > .catalog-card.catalog-card--tea::before { background: radial-gradient(circle, rgba(122, 151, 103, .42), transparent 68%); }
+        #catalog-grid > .catalog-card > * { position: relative; z-index: 1; }
+        @media (hover: hover) and (pointer: fine) {
+            #catalog-grid > .catalog-card:hover { transform: translateY(-5px); border-color: rgba(218, 186, 137, .42); box-shadow: 0 24px 58px rgba(12, 8, 5, .34); }
+            #catalog-grid > .catalog-card:hover::before { opacity: .65; transform: scale(1.1); }
+            #philosophy article:hover, #guide .glass-card:hover { transform: translateY(-4px); }
+        }
+        @media (max-width: 767px) {
+            .hero-panel > .max-w-5xl > .pt-4 { gap: .4rem; font-size: .68rem; }
+            .hero-panel > .max-w-5xl > .pt-4 span { padding: .36rem .58rem; }
+        }
         /* Show only the intro until its explicit start button is used. */
         html.intro-gated, body.intro-gated { height: 100svh; overflow: hidden; overscroll-behavior: none; }
         body.intro-gated { position: fixed; inset: 0; width: 100%; }
@@ -1444,7 +1472,7 @@
 
             filtered.forEach(item => {
                 const card = document.createElement('div');
-                card.className = "catalog-card glass-card rounded-2xl p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300";
+                card.className = `catalog-card catalog-card--${item.type} glass-card rounded-2xl p-6 flex flex-col justify-between hover:scale-[1.02] transition-all duration-300`;
                 
                 let iconClass = item.type === 'coffee' ? 'fa-mug-hot text-brand-gold' : 'fa-leaf text-emerald-400';
                 const isCoffee = item.type === 'coffee';
