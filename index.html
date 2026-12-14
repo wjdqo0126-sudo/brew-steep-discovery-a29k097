@@ -680,19 +680,20 @@
         <div class="text-center mb-10">
             <span class="text-brand-gold text-xs font-bold tracking-widest uppercase block mb-2" data-i18n="quiz.sectionTitle">TASTE TYPE TEST</span>
             <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white mb-4" data-i18n="quiz.heading">나의 커피 & 차 취향 유형</h2>
-                <p class="text-gray-400 max-w-xl mx-auto text-sm sm:text-base" data-i18n="quiz.subheading">8개의 질문으로 커피와 차 취향 유형을 찾아보고, 나에게 어울리는 한 잔을 만나보세요.</p>
+                <p class="text-gray-400 max-w-xl mx-auto text-sm sm:text-base" data-i18n="quiz.subheading">총 100문항으로 4가지 취향 축을 살펴보고, 16가지 유형 중 나에게 어울리는 한 잔을 찾아보세요.</p>
         </div>
 
         <div class="glass-card rounded-2xl p-6 sm:p-10 relative overflow-hidden shadow-2xl">
             <!-- Progress Bar -->
+            <p class="text-xs text-gray-400 mb-3" data-i18n="quiz.poolNote">총 100문항 · 4가지 취향 축을 차근차근 살펴봐요.</p>
             <div id="quiz-progress-bar-bg" class="w-full bg-gray-800 h-2 rounded-full mb-8 overflow-hidden">
-                <div id="quiz-progress-bar" class="bg-gradient-to-r from-brand-500 to-brand-gold h-full w-[12.5%] transition-all duration-300"></div>
+                <div id="quiz-progress-bar" class="bg-gradient-to-r from-brand-500 to-brand-gold h-full w-[1%] transition-all duration-300"></div>
             </div>
 
             <!-- Quiz Questions Box -->
             <div id="quiz-box">
                 <div class="flex items-center justify-between text-xs font-semibold text-brand-300 uppercase tracking-wider mb-2">
-                    <span><span data-i18n="quiz.step">Step</span> <span id="quiz-current-step">1</span> / <span id="quiz-total-steps">8</span></span>
+                    <span><span data-i18n="quiz.step">Step</span> <span id="quiz-current-step">1</span> / <span id="quiz-total-steps">100</span></span>
                     <button id="quiz-back-btn" onclick="goBackQuizStep()" class="hidden text-gray-400 hover:text-brand-gold normal-case" data-i18n="quiz.back">← 이전 선택</button>
                 </div>
                 <h3 id="quiz-question" tabindex="-1" aria-live="polite" class="text-xl sm:text-2xl font-bold text-white mb-6"></h3>
@@ -711,6 +712,7 @@
                     <span id="result-type-code" class="text-xs text-brand-300 uppercase tracking-widest font-bold" data-i18n="quiz.resultBadge">YOUR TASTE TYPE</span>
                     <h3 id="result-title" class="font-serif text-3xl sm:text-4xl font-bold text-white mt-1 mb-2"></h3>
                     <p id="result-profile" class="text-brand-200 max-w-xl mx-auto text-sm sm:text-base leading-relaxed mb-4"></p>
+                    <p id="result-warm" class="max-w-2xl mx-auto rounded-2xl border border-brand-gold/25 bg-brand-gold/5 px-5 py-4 text-white/90 text-sm sm:text-base leading-relaxed"></p>
                     <h4 id="result-drink" class="text-white text-lg font-bold"></h4>
                     <p id="result-roast" class="text-brand-300 text-xs sm:text-sm font-semibold tracking-wide"></p>
                     <p id="result-desc" class="text-gray-300 max-w-xl mx-auto text-sm sm:text-base leading-relaxed"></p>
@@ -906,7 +908,7 @@
                 nav: { philosophy: "브랜드 철학", quiz: "취향 찾기", archive: "아카이브", timer: "추출 타이머", guide: "카페 주문 팁" },
                 hero: {
                     title: "내 취향의 커피와 차, 같이 찾아볼까요?",
-                    subtitle: "좋아하는 맛은 사람마다 다르니까요. MBTI처럼 가볍게 8문항에 답하고, 우리 같이 나만의 원두와 차를 찾아봐요.",
+                    subtitle: "사람마다 취향은 다르니까요. 100개의 질문으로 16가지 유형을 찾아, 나에게 어울리는 원두와 차를 발견해봐요.",
                     journeyFind: "발견하기", journeyBrew: "내려보기", journeyEnjoy: "즐기기",
                     ctaQuiz: "취향 검사 시작하기",
                     ctaTimer: "추출 타이머 사용하기",
@@ -923,7 +925,8 @@
                 quiz: {
                     sectionTitle: "TASTE TYPE TEST",
                     heading: "나의 커피 & 차 취향 유형",
-                    subheading: "8개의 질문으로 커피와 차 취향 유형을 찾아보고, 나에게 어울리는 한 잔을 만나보세요.",
+                    subheading: "총 100문항으로 4가지 취향 축을 살펴보고, 16가지 유형 중 나에게 어울리는 한 잔을 찾아보세요.",
+                    poolNote: "총 100문항 · 4가지 취향 축을 차근차근 살펴봐요.",
                     step: "단계",
                     resultBadge: "나의 취향 유형",
                     brewNow: "집에서 내릴 때 타이머 보기",
@@ -968,7 +971,7 @@
                 nav: { philosophy: "Our Philosophy", quiz: "Taste Quiz", archive: "Archive", timer: "Brew Timer", guide: "Café order tips" },
                 hero: {
                     title: "Let's find your kind of coffee and tea.",
-                    subtitle: "We all enjoy different flavors. Answer 8 lighthearted, MBTI-style questions, and let's discover beans and teas that might feel like you.",
+                    subtitle: "Everyone enjoys different flavors. Explore 100 questions, discover one of 16 taste types, and find the coffee or tea that feels like you.",
                     journeyFind: "DISCOVER", journeyBrew: "BREW", journeyEnjoy: "ENJOY",
                     ctaQuiz: "Start the taste quiz",
                     ctaTimer: "Use Brew Timer",
@@ -985,7 +988,8 @@
                 quiz: {
                     sectionTitle: "TASTE TYPE TEST",
                     heading: "Discover Your Taste Type",
-                    subheading: "Answer eight quick questions to discover your coffee and tea taste type.",
+                    subheading: "Explore four taste axes across 100 questions and discover which of 16 types feels like you.",
+                    poolNote: "100 questions · four taste axes, explored one by one.",
                     step: "Step",
                     resultBadge: "YOUR TASTE TYPE",
                     brewNow: "Brewing at home? Open the timer",
@@ -1033,7 +1037,7 @@
                 nav: { philosophy: "私たちの哲学", quiz: "好み診断", archive: "アーカイブ", timer: "タイマー", guide: "カフェでの注文" },
                 hero: {
                     title: "自分らしいコーヒーとお茶、一緒に見つけませんか？",
-                    subtitle: "好きな味は人それぞれ。MBTIのように気軽な8つの質問で、自分に合う豆やお茶を一緒に探しましょう。",
+                    subtitle: "好きな味は人それぞれ。100の質問から16の好みタイプを見つけ、自分に合うコーヒーやお茶を探しましょう。",
                     journeyFind: "見つける", journeyBrew: "淹れる", journeyEnjoy: "楽しむ",
                     ctaQuiz: "好みタイプ診断を始める",
                     ctaTimer: "タイマーを使う",
@@ -1050,7 +1054,8 @@
                 quiz: {
                     sectionTitle: "好みタイプ診断",
                     heading: "コーヒーとお茶の好みタイプ診断",
-                    subheading: "8つの質問からコーヒーやお茶の好みをタイプ診断。あなたに合う一杯を見つけましょう。",
+                    subheading: "100の質問で4つの好み軸を確かめ、16タイプから自分に合う一杯を見つけましょう。",
+                    poolNote: "全100問 · 4つの好みの軸を順番に見ていきます。",
                     step: "ステップ",
                     resultBadge: "あなたの好みタイプ",
                     brewNow: "自宅で淹れる方はこちら：タイマーを使う",
@@ -1098,7 +1103,7 @@
                 nav: { philosophy: "品牌理念", quiz: "口味测验", archive: "风味档案", timer: "萃取计时", guide: "咖啡馆点单" },
                 hero: {
                     title: "一起找到适合自己的咖啡与茶吧。",
-                    subtitle: "每个人喜欢的风味都不同。像MBTI测验一样轻松回答8个问题，一起发现适合自己的咖啡豆与茶。",
+                    subtitle: "每个人的口味都不同。通过100道问题探索16种口味类型，找到适合自己的咖啡与茶。",
                     journeyFind: "发现", journeyBrew: "冲煮", journeyEnjoy: "享受",
                     ctaQuiz: "开始口味类型测试",
                     ctaTimer: "使用萃取计时器",
@@ -1115,7 +1120,8 @@
                 quiz: {
                     sectionTitle: "口味类型测试",
                     heading: "咖啡与茶的口味类型测试",
-                    subheading: "回答八个问题，测出你的咖啡与茶口味类型，发现适合自己的那一杯。",
+                    subheading: "通过100道问题了解四个口味维度，从16种类型中找到适合自己的那一杯。",
+                    poolNote: "共100题 · 逐步探索四个口味维度。",
                     step: "步骤",
                     resultBadge: "你的口味类型",
                     brewNow: "在家冲煮？打开计时器",
@@ -1186,50 +1192,33 @@
         }
 
         // --- 2. Interactive Preference Quiz Logic ---
-        const quizQuestions = [
-            { axis: "drink", q: { ko: "오늘 한 잔을 고른다면?", en: "What sounds good for your next cup?", ja: "次の一杯に選ぶなら？", zh: "下一杯你想选什么？" }, options: [
-                { label: { ko: "향과 산지를 찾아가는 커피", en: "Coffee, with origins and aromas to explore", ja: "産地や香りを楽しむコーヒー", zh: "探索产地与香气的咖啡" }, value: "coffee" },
-                { label: { ko: "잎마다 다른 매력이 있는 차", en: "Tea, with a world of leaves to discover", ja: "茶葉ごとの個性を楽しむお茶", zh: "感受不同茶叶个性的茶" }, value: "tea" }
-            ]},
-            { axis: "flavor", q: { ko: "어떤 향이 더 마음을 끄나요?", en: "Which aromas draw you in?", ja: "どんな香りに惹かれますか？", zh: "哪种香气更吸引你？" }, options: [
-                { label: { ko: "시트러스·베리처럼 산뜻하고 화사한 향", en: "Bright citrus, berries, and floral notes", ja: "柑橘やベリー、花のような爽やかな香り", zh: "柑橘、莓果与花香般的清新风味" }, value: "bright" },
-                { label: { ko: "초콜릿·견과·맥아처럼 고소하고 깊은 향", en: "Deep chocolate, nuts, and malty notes", ja: "チョコやナッツ、モルトのような深い香り", zh: "巧克力、坚果与麦芽般的醇厚香气" }, value: "rich" }
-            ]},
-            { axis: "body", q: { ko: "입안에 남는 느낌은 어느 쪽이 좋아요?", en: "What kind of feel do you like in a cup?", ja: "口あたりはどちらが好みですか？", zh: "你喜欢怎样的口感？" }, options: [
-                { label: { ko: "맑고 가벼워서 산뜻한 한 모금", en: "Clean and light, with a crisp finish", ja: "すっきり軽やかで、後味も爽やか", zh: "清透轻盈，余韵清爽" }, value: "light" },
-                { label: { ko: "벨벳처럼 부드럽고 묵직한 한 모금", en: "Smooth and full, with a lingering finish", ja: "なめらかでコクがあり、余韻も長め", zh: "顺滑饱满，回味悠长" }, value: "full" }
-            ]},
-            { axis: "discovery", q: { ko: "새로운 음료를 고를 때 나는…", en: "When choosing something new, I…", ja: "新しい一杯を選ぶときは…", zh: "尝试新饮品时，我会……" }, options: [
-                { label: { ko: "처음 보는 산지와 향미를 먼저 살펴봐", en: "Look for an origin or flavor I haven't tried", ja: "まだ知らない産地や風味を試したい", zh: "想尝试没体验过的产地与风味" }, value: "explore" },
-                { label: { ko: "익숙하고 믿음 가는 클래식부터 골라", en: "Start with a familiar, trusted classic", ja: "安心できる定番から選びたい", zh: "先从熟悉、安心的经典款开始" }, value: "classic" }
-            ]},
-            { axis: "drink", q: { ko: "쉬어가는 시간에 더 자주 손이 가는 건?", en: "What do you reach for during a quiet break?", ja: "ひと息つくとき、よく手に取るのは？", zh: "休息片刻时，你更常拿起什么？" }, options: [
-                { label: { ko: "갓 내린 커피의 향", en: "The aroma of freshly brewed coffee", ja: "淹れたてのコーヒーの香り", zh: "刚冲好的咖啡香气" }, value: "coffee" },
-                { label: { ko: "천천히 우러나는 차의 향", en: "The gentle aroma of steeping tea", ja: "ゆっくり広がるお茶の香り", zh: "慢慢舒展的茶香" }, value: "tea" }
-            ]},
-            { axis: "flavor", q: { ko: "마지막 한 모금에 바라는 여운은?", en: "What finish would you love to remember?", ja: "飲み終えたあと、どんな余韻がうれしい？", zh: "你希望最后留下怎样的余韵？" }, options: [
-                { label: { ko: "과일처럼 생기 있고 꽃처럼 향긋한 여운", en: "Lively fruit and fragrant florals", ja: "果実のようにみずみずしく、花のような余韻", zh: "果香般鲜活、花香般芬芳的余韵" }, value: "bright" },
-                { label: { ko: "구운 견과와 카카오처럼 포근한 여운", en: "Comforting roasted nuts and cocoa", ja: "ローストナッツやカカオのような温かな余韻", zh: "烘烤坚果与可可般温暖的余韵" }, value: "rich" }
-            ]},
-            { axis: "body", q: { ko: "마시고 난 뒤 기분 좋은 느낌은?", en: "How should your cup leave you feeling?", ja: "飲んだあと、どんな気分になりたい？", zh: "喝完之后，你希望是什么感觉？" }, options: [
-                { label: { ko: "입안이 개운하고 가뿐한 느낌", en: "Refreshed, clear, and light", ja: "口の中がすっきりして軽やか", zh: "清新爽口、轻松无负担" }, value: "light" },
-                { label: { ko: "풍미가 오래 남아 든든한 느낌", en: "Satisfied by a lasting, full flavor", ja: "風味が長く続いて満たされる感じ", zh: "风味持久，喝完满足踏实" }, value: "full" }
-            ]},
-            { axis: "discovery", q: { ko: "메뉴판에서 고르는 방식은?", en: "How do you choose from a menu?", ja: "メニューから選ぶときは？", zh: "看菜单时，你通常会？" }, options: [
-                { label: { ko: "오늘의 새로운 추천을 시도해봐", en: "Try the barista's new recommendation", ja: "今日の新しいおすすめを試してみる", zh: "试试今日的新推荐" }, value: "explore" },
-                { label: { ko: "내가 좋아하는 클래식 메뉴로 가", en: "Go with a classic I already love", ja: "好きな定番メニューを選ぶ", zh: "选择自己喜欢的经典款" }, value: "classic" }
-            ]}
-        ];
+        const questionContextRows = [["아침 첫 잔","your first cup in the morning","朝の最初の一杯","早晨的第一杯"],["집중이 필요한 오후","a focused afternoon","集中したい午後","需要专注的下午"],["책을 읽는 시간","a quiet reading break","読書の時間","阅读时光"],["친구와 카페에서 대화할 때","a café chat with a friend","友人とのカフェでの会話","和朋友在咖啡馆聊天"],["점심 식사 뒤","after lunch","昼食のあと","午餐后"],["비 오는 날 창가","a rainy day by the window","雨の日の窓辺","雨天的窗边"],["더운 여름날","a hot summer day","暑い夏の日","炎热的夏日"],["추운 저녁","a cold evening","寒い夕方","寒冷的傍晚"],["긴 하루를 마친 뒤","the end of a long day","長い一日の終わり","漫长的一天结束后"],["처음 방문한 카페","your first visit to a café","初めて訪れたカフェ","第一次去一家咖啡馆"],["아침 식탁","the breakfast table","朝食のテーブル","早餐桌上"],["달콤한 디저트와 함께","alongside a sweet dessert","甘いデザートと一緒に","搭配甜点时"],["혼자 보내는 조용한 시간","a quiet moment alone","ひとりで過ごす静かな時間","独处的安静时光"],["산책을 마친 뒤","after a walk","散歩のあと","散步之后"],["일을 시작하기 전","before starting work","仕事を始める前","开始工作之前"],["늦은 오후의 짧은 휴식","a late-afternoon pause","午後遅くのひと休み","傍晚短暂休息时"],["여행지의 낯선 거리","an unfamiliar street while traveling","旅先の知らない街","旅行时陌生的街道"],["오랜만에 만난 사람과","with someone you have not seen in a while","久しぶりに会う人と","和久别重逢的人在一起"],["바쁜 아침","a busy morning","忙しい朝","忙碌的早晨"],["느긋한 주말","a slow weekend","ゆったりした週末","悠闲的周末"],["간단한 간식 시간","a simple snack break","軽いおやつの時間","简单的零食时间"],["낯선 메뉴를 살펴볼 때","looking over an unfamiliar menu","見慣れないメニューを眺めるとき","浏览陌生菜单时"],["누군가에게 작은 선물을 고를 때","choosing a small gift for someone","誰かへの小さな贈りものを選ぶとき","为别人挑选一份小礼物时"],["매일 반복되는 일상","your everyday routine","毎日の習慣","日常生活中"],["기분 전환이 필요할 때","when you need a change of pace","気分転換したいとき","需要转换心情时"]];
+        const quizAxisKeys = ["drink", "flavor", "body", "discovery"];
+        const quizQuestionTemplates = {
+          ko:{drink:"{context}에는 커피와 차 중 무엇을 고르고 싶나요?",flavor:"{context}에는 어떤 향미가 더 끌리나요?",body:"{context}에 어울리는 한 모금의 느낌은?",discovery:"{context}에서 새로운 맛과 익숙한 클래식 중 어느 쪽을 고르나요?"},
+          en:{drink:"At {context}, would you choose coffee or tea?",flavor:"At {context}, which flavors appeal to you more?",body:"At {context}, which mouthfeel would you prefer?",discovery:"At {context}, would you explore something new or choose a classic?"},
+          ja:{drink:"{context}では、コーヒーとお茶のどちらを選びたいですか？",flavor:"{context}では、どんな風味に惹かれますか？",body:"{context}に合う口あたりは？",discovery:"{context}では、新しい味と定番のどちらを選びますか？"},
+          zh:{drink:"{context}时，你更想选咖啡还是茶？",flavor:"{context}时，哪种风味更吸引你？",body:"{context}时，你更喜欢哪种口感？",discovery:"{context}时，你会探索新口味还是选择经典款？"}
+        };
+        const quizAnswerChoices = {
+          ko:{drink:[{value:"coffee",label:"커피"},{value:"tea",label:"차"}],flavor:[{value:"bright",label:"산뜻하고 화사한 향"},{value:"rich",label:"깊고 고소한 풍미"}],body:[{value:"light",label:"맑고 가벼운 한 모금"},{value:"full",label:"부드럽고 묵직한 한 모금"}],discovery:[{value:"explore",label:"새로운 맛을 탐험"},{value:"classic",label:"익숙한 클래식을 선택"}]},
+          en:{drink:[{value:"coffee",label:"Coffee"},{value:"tea",label:"Tea"}],flavor:[{value:"bright",label:"Bright, lively aromas"},{value:"rich",label:"Deep, comforting flavors"}],body:[{value:"light",label:"Clean and light"},{value:"full",label:"Smooth and full-bodied"}],discovery:[{value:"explore",label:"Explore something new"},{value:"classic",label:"Choose a trusted classic"}]},
+          ja:{drink:[{value:"coffee",label:"コーヒー"},{value:"tea",label:"お茶"}],flavor:[{value:"bright",label:"爽やかで華やかな香り"},{value:"rich",label:"深く香ばしい風味"}],body:[{value:"light",label:"すっきり軽やか"},{value:"full",label:"なめらかでコクがある"}],discovery:[{value:"explore",label:"新しい味を探す"},{value:"classic",label:"安心の定番を選ぶ"}]},
+          zh:{drink:[{value:"coffee",label:"咖啡"},{value:"tea",label:"茶"}],flavor:[{value:"bright",label:"清新明亮的香气"},{value:"rich",label:"醇厚温润的风味"}],body:[{value:"light",label:"清透轻盈"},{value:"full",label:"顺滑饱满"}],discovery:[{value:"explore",label:"探索新风味"},{value:"classic",label:"选择熟悉的经典"}]}
+        };
+        const quizQuestionPool = quizAxisKeys.flatMap(axis => questionContextRows.map((row,i)=>({id:axis+"-"+(i+1),axis,q:{ko:quizQuestionTemplates.ko[axis].replace("{context}",row[0]),en:quizQuestionTemplates.en[axis].replace("{context}",row[1]),ja:quizQuestionTemplates.ja[axis].replace("{context}",row[2]),zh:quizQuestionTemplates.zh[axis].replace("{context}",row[3])}})));
+        if(quizQuestionPool.length!==100||quizAxisKeys.some(axis=>quizQuestionPool.filter(q=>q.axis===axis).length!==25))throw new Error("Question bank must have 25 questions per axis.");
+        const shuffleQuestions=list=>{const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 
         const quizProfileLabels = {
-            ko: { typeLabel: "취향 코드", drink: { coffee: "커피파", tea: "티파" }, flavor: { bright: "산뜻한 향미", rich: "깊고 고소한 풍미" }, body: { light: "가벼운 바디", full: "묵직한 바디" }, discovery: { explore: "새로운 맛 탐험", classic: "익숙한 클래식" }, names: { coffeeBright: "산뜻한 원두 탐험가", coffeeRich: "깊은 풍미의 커피 애호가", teaBright: "화사한 티 컬렉터", teaRich: "깊은 여운의 티 애호가" }, recommendation: "너와 잘 맞을 한 잔" },
-            en: { typeLabel: "Taste code", drink: { coffee: "Coffee person", tea: "Tea person" }, flavor: { bright: "Bright & lively", rich: "Deep & comforting" }, body: { light: "Light-bodied", full: "Full-bodied" }, discovery: { explore: "Curious explorer", classic: "Classic comfort" }, names: { coffeeBright: "Bright Bean Explorer", coffeeRich: "Deep-Flavor Coffee Lover", teaBright: "Bright Tea Curator", teaRich: "Deep-Note Tea Lover" }, recommendation: "A cup that may suit you" },
-            ja: { typeLabel: "好みコード", drink: { coffee: "コーヒー派", tea: "お茶派" }, flavor: { bright: "爽やかな風味", rich: "深く香ばしい風味" }, body: { light: "軽やかな口あたり", full: "しっかりしたコク" }, discovery: { explore: "新しい味を探すタイプ", classic: "定番を楽しむタイプ" }, names: { coffeeBright: "爽やか豆の探究家", coffeeRich: "深い味わいのコーヒー好き", teaBright: "華やかティーコレクター", teaRich: "余韻を楽しむお茶好き" }, recommendation: "あなたに合いそうな一杯" },
-            zh: { typeLabel: "口味代码", drink: { coffee: "咖啡派", tea: "茶派" }, flavor: { bright: "清新明亮", rich: "醇厚温润" }, body: { light: "轻盈口感", full: "饱满醇厚" }, discovery: { explore: "喜欢探索新风味", classic: "偏爱经典熟悉款" }, names: { coffeeBright: "清爽咖啡探索者", coffeeRich: "醇厚咖啡爱好者", teaBright: "清新茶香收藏家", teaRich: "悠长茶韵爱好者" }, recommendation: "也许适合你的这一杯" }
+          ko:{typeLabel:"취향 코드",drink:{coffee:"커피파",tea:"차파"},flavor:{bright:"산뜻하고 화사한 향",rich:"깊고 고소한 풍미"},body:{light:"맑고 가벼운 바디",full:"부드럽고 묵직한 바디"},discovery:{explore:"새 맛 탐험",classic:"클래식 선호"},recommendation:"당신에게 어울릴 한 잔",nameParts:{drink:{coffee:"빈",tea:"리프"},flavor:{bright:"햇살",rich:"노을"},body:{light:"산들",full:"벨벳"},discovery:{explore:"탐험가",classic:"키퍼"}},praise:{drink:{coffee:"원두의 작은 차이를 알아보는 눈",tea:"찻잎의 섬세한 결을 느끼는 감각"},flavor:{bright:"산뜻한 향을 반기는 마음",rich:"깊은 풍미를 아끼는 마음"},body:{light:"가벼운 균형을 찾는 취향",full:"포근한 바디감을 즐기는 취향"},discovery:{explore:"새로운 맛을 향한 호기심",classic:"익숙한 한 잔을 깊이 즐기는 여유"}},message:"{drink}, {flavor}, {body}, {discovery}. 이 네 가지는 모두 당신의 멋진 감각이에요. 한 잔씩 천천히, 당신다운 맛을 찾아가도 괜찮아요."},
+          en:{typeLabel:"Taste code",drink:{coffee:"Coffee person",tea:"Tea person"},flavor:{bright:"Bright & floral",rich:"Deep & comforting"},body:{light:"Light-bodied",full:"Full-bodied"},discovery:{explore:"Curious explorer",classic:"Classic keeper"},recommendation:"A cup for your taste",nameParts:{drink:{coffee:"BEAN",tea:"LEAF"},flavor:{bright:"SUNRISE",rich:"EMBER"},body:{light:"BREEZE",full:"VELVET"},discovery:{explore:"EXPLORER",classic:"KEEPER"}},praise:{drink:{coffee:"the small differences between coffee beans",tea:"the quiet layers within tea"},flavor:{bright:"bright, lively aromas",rich:"deep, comforting flavors"},body:{light:"a clean, light finish",full:"a smooth, full-bodied sip"},discovery:{explore:"your curiosity for new tastes",classic:"the comfort of familiar classics"}},message:"You notice {drink}, welcome {flavor}, enjoy {body}, and value {discovery}. Those are lovely instincts to bring to a cup. Take your time; your favorite is worth discovering."},
+          ja:{typeLabel:"好みコード",drink:{coffee:"コーヒー派",tea:"お茶派"},flavor:{bright:"爽やかで華やか",rich:"深く香ばしい"},body:{light:"軽やかな口あたり",full:"しっかりしたコク"},discovery:{explore:"新しい味を探す",classic:"定番を楽しむ"},recommendation:"あなたに合いそうな一杯",nameParts:{drink:{coffee:"ビーン",tea:"リーフ"},flavor:{bright:"陽だまり",rich:"余韻"},body:{light:"そよ風",full:"ベルベット"},discovery:{explore:"探検家",classic:"定番キーパー"}},praise:{drink:{coffee:"豆の小さな違いに気づく感性",tea:"茶葉の繊細な重なりを感じる心"},flavor:{bright:"明るく華やかな香りを楽しむ気持ち",rich:"深く温かな風味を大切にする心"},body:{light:"軽やかなバランスを求める好み",full:"なめらかなコクを楽しむ好み"},discovery:{explore:"新しい味への好奇心",classic:"馴染みの一杯を深く味わう余裕"}},message:"{drink}、{flavor}、{body}、{discovery}。その感覚はどれもあなたらしい素敵な好みです。焦らず一杯ずつ、自分に合う味を見つけていきましょう。"},
+          zh:{typeLabel:"口味代码",drink:{coffee:"咖啡派",tea:"茶派"},flavor:{bright:"清新明亮",rich:"醇厚温润"},body:{light:"轻盈口感",full:"饱满醇厚"},discovery:{explore:"探索新风味",classic:"偏爱经典"},recommendation:"适合你的这一杯",nameParts:{drink:{coffee:"豆香",tea:"茶韵"},flavor:{bright:"晨光",rich:"余韵"},body:{light:"微风",full:"丝绒"},discovery:{explore:"探索者",classic:"经典守护者"}},praise:{drink:{coffee:"留意咖啡豆细微差异的眼光",tea:"感受茶叶细腻层次的心意"},flavor:{bright:"喜欢清新明亮香气的心情",rich:"珍惜醇厚温暖风味的感受"},body:{light:"寻找轻盈平衡的偏好",full:"享受顺滑饱满口感的偏好"},discovery:{explore:"对新风味的好奇心",classic:"细细品味熟悉经典的从容"}},message:"{drink}、{flavor}、{body}、{discovery}，都是你独有的美好感受。慢慢来，一杯一杯找到真正喜欢的味道就好。"}
         };
-
         let quizAnswers = {};
         let currentStep = 0;
+        let activeQuizQuestions = [];
 
         function startTasteTest() {
             resetQuiz();
@@ -1245,13 +1234,13 @@
         }
 
         function renderQuizStep() {
-            if (currentStep >= quizQuestions.length) return;
-            const qData = quizQuestions[currentStep];
+            if (currentStep >= activeQuizQuestions.length) return;
+            const qData = activeQuizQuestions[currentStep];
             document.getElementById('quiz-question').textContent = qData.q[currentLang];
             document.getElementById('quiz-current-step').textContent = currentStep + 1;
-            document.getElementById('quiz-total-steps').textContent = quizQuestions.length;
+            document.getElementById('quiz-total-steps').textContent = activeQuizQuestions.length;
             
-            const progressPct = ((currentStep + 1) / quizQuestions.length) * 100;
+            const progressPct = ((currentStep + 1) / activeQuizQuestions.length) * 100;
             document.getElementById('quiz-progress-bar').style.width = progressPct + '%';
 
             const optsContainer = document.getElementById('quiz-options');
@@ -1259,7 +1248,7 @@
             const back = document.getElementById("quiz-back-btn");
             if (back) back.classList.toggle("hidden", currentStep === 0);
 
-            qData.options.forEach((opt, idx) => {
+            quizAnswerChoices[currentLang][qData.axis].forEach((opt, idx) => {
                 const btn = document.createElement('button');
                 btn.className = "taste-choice group p-5 rounded-2xl border border-gray-700 bg-gradient-to-br from-brand-900/50 to-black/30 hover:from-brand-500/20 hover:border-brand-gold text-left font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg flex items-center justify-between";
                 btn.style.animationDelay = (idx * 90) + "ms";
@@ -1279,7 +1268,7 @@
         function selectQuizOption(opt) {
             quizAnswers[currentStep] = opt;
             currentStep++;
-            if (currentStep < quizQuestions.length) {
+            if (currentStep < activeQuizQuestions.length) {
                 renderQuizStep();
             } else {
                 showQuizResult();
@@ -1306,9 +1295,9 @@
                 body: resolveAxis("body", "light", "full"),
                 discovery: resolveAxis("discovery", "explore", "classic")
             };
-            const typeCode = `${profile.drink === "coffee" ? "C" : "T"}-${profile.flavor === "bright" ? "B" : "R"}-${profile.body === "light" ? "L" : "F"}-${profile.discovery === "explore" ? "E" : "C"}`;
+            const typeCode = `${profile.drink === "coffee" ? "C" : "T"}${profile.flavor === "bright" ? "B" : "D"}${profile.body === "light" ? "L" : "F"}${profile.discovery === "explore" ? "E" : "K"}`;
             const copy = quizProfileLabels[currentLang];
-            const typeNameKey = `${profile.drink}${profile.flavor === "bright" ? "Bright" : "Rich"}`;
+            const typeName = quizAxisKeys.map(axis => copy.nameParts[axis][profile[axis]]).join(" · ");
             const catalogProfiles = {
                 pourover: { flavor: "bright", body: "light", discovery: "explore" }, frenchpress: { flavor: "rich", body: "full", discovery: "classic" }, espresso: { flavor: "rich", body: "full", discovery: "classic" },
                 earlgrey: { flavor: "bright", body: "light", discovery: "explore" }, sencha: { flavor: "bright", body: "light", discovery: "classic" }, chamomile: { flavor: "bright", body: "light", discovery: "explore" },
@@ -1323,8 +1312,14 @@
             }).sort((a, b) => b.score - a.score)[0]?.item || catalogData[0];
 
             document.getElementById('result-type-code').textContent = `${copy.typeLabel} · ${typeCode}`;
-            document.getElementById('result-title').textContent = copy.names[typeNameKey];
-            document.getElementById('result-profile').textContent = [copy.drink[profile.drink], copy.flavor[profile.flavor], copy.body[profile.body], copy.discovery[profile.discovery]].join(" · ");
+            document.getElementById('result-title').textContent = typeName;
+            document.getElementById('result-profile').textContent = quizAxisKeys.map(axis => {
+                const axisCount = Object.values(quizAnswers).filter(answer => answer?.axis === axis).length || 1;
+                const percent = Math.round((totals[axis][profile[axis]] / axisCount) * 100);
+                return copy[axis][profile[axis]] + " " + percent + "%";
+            }).join(" · ");
+            const warmMessage = copy.message.replace(/\{(drink|flavor|body|discovery)\}/g, (_, axis) => copy.praise[axis][profile[axis]]);
+            document.getElementById('result-warm').textContent = warmMessage;
             document.getElementById('result-drink').textContent = `${copy.recommendation}: ${recommended.name[currentLang]}`;
             document.getElementById('result-roast').textContent = `${localizeCatalogTerm(recommended.roast)} · ${recommended.temp}`;
             document.getElementById('result-desc').textContent = recommended.desc[currentLang];
@@ -1344,6 +1339,7 @@
         function resetQuiz() {
             currentStep = 0;
             quizAnswers = {};
+            activeQuizQuestions = shuffleQuestions(quizQuestionPool);
             document.getElementById('quiz-result').classList.add('hidden');
             document.getElementById('quiz-box').classList.remove('hidden');
             document.getElementById('quiz-progress-bar-bg').classList.remove('hidden');
