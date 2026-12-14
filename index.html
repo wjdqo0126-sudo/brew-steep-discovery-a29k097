@@ -1252,7 +1252,7 @@
                 const btn = document.createElement('button');
                 btn.className = "taste-choice group p-5 rounded-2xl border border-gray-700 bg-gradient-to-br from-brand-900/50 to-black/30 hover:from-brand-500/20 hover:border-brand-gold text-left font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:shadow-lg flex items-center justify-between";
                 btn.style.animationDelay = (idx * 90) + "ms";
-                btn.innerHTML = `<span>${opt.label[currentLang]}</span> <i class="fa-solid fa-chevron-right text-brand-gold text-sm"></i>`;
+                btn.innerHTML = `<span>${opt.label}</span> <i class="fa-solid fa-chevron-right text-brand-gold text-sm"></i>`;
                 btn.onclick = () => selectQuizOption(opt);
                 optsContainer.appendChild(btn);
             });
